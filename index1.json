@@ -874,19 +874,6 @@
     "hardwareVersionMax": 5
   },
   {
-    "fileName": "ZigUSB_C6.ota",
-    "fileVersion": 324,
-    "fileSize": 696046,
-    "originalUrl": "https://github.com/xyzroe/ZigUSB_C6/releases/download/324/ZigUSB_C6.ota",
-    "url": "https://github.com/Koenkk/zigbee-OTA/raw/master/images1/xyzroe/ZigUSB_C6.ota",
-    "imageType": 4113,
-    "manufacturerCode": 13379,
-    "sha512": "c1358d6d8cc79ab74a7d117cacb897ebc13cc68e7eb4dbdbb4614797e61ca85ab4fc522f70285b6e96f7ab1a0470c3fb3e1f3da7a68c03b57eeee0485069d115",
-    "otaHeaderString": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-    "modelId": "ZigUSB_C6",
-    "releaseNotes": "https://github.com/xyzroe/ZigUSB_C6/releases/tag/324"
-  },
-  {
     "fileName": "1141-020a-01223001-Z03MMC.zigbee",
     "fileVersion": 19017729,
     "fileSize": 128578,
@@ -1255,5 +1242,18 @@
     "manufacturerCode": 4655,
     "sha512": "95aac7aacb41c9437c9b372bade31c7a1201180c21083cd0ef588ecb9be9208d4d97593528f6ebbe1039d850ee6702eb3f1835488363b30b1a694ac19bf92ae2",
     "otaHeaderString": "EBL VM_SWITCH\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+  },
+  {
+    "fileName": "ZigUSB_C6.ota",
+    "fileVersion": 407,
+    "fileSize": 416645,
+    "originalUrl": "https://github.com/xyzroe/ZigUSB_C6/releases/download/407/ZigUSB_C6.ota",
+    "url": "https://github.com/Koenkk/zigbee-OTA/raw/master/images1/xyzroe/ZigUSB_C6.ota",
+    "imageType": 4113,
+    "manufacturerCode": 13379,
+    "sha512": "ec392dc3cde87ac2a6f39d848f38094f7a8a3a2df4818772ec866fdf9af03bcff3d0ec1985a00874a8b9599aaedc89bc7c26ac4c2b5732dcd7d40f6fff8a3a80",
+    "otaHeaderString": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "releaseNotes": "https://github.com/xyzroe/ZigUSB_C6/releases/tag/407",
+    "modelId": "ZigUSB_C6"
   }
 ]
